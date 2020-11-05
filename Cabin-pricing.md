@@ -43,13 +43,12 @@ Each time a client book online. We need to collect following information from Se
 We display these data. Please see mock up below "Clients data display feature"
 
 # Mock up
-**Cabin pricing front with skyscanner feature**
-![](https://ibb.co/WDHTfML)
-<a href="https://ibb.co/WDHTfML"><img src="https://i.ibb.co/CJwrQYf/Capture-d-e-cran-2020-11-03-a-17-39-40.png" alt="Capture-d-e-cran-2020-11-03-a-17-39-40" border="0"></a>
+Cabin pricing front with skyscanner feature
+![General mock up](<a href="https://ibb.co/9pFG8zW"><img src="https://i.ibb.co/BfXwzdB/Capture-d-e-cran-2020-11-05-a-13-22-25.png" alt="Capture-d-e-cran-2020-11-05-a-13-22-25" border="0"></a>)
+***
 
-**Clients data display feature**
-When user clicks on Profil pictures on the right colomn "à bord"<br>
-<a href="https://ibb.co/B27pD3c"><img src="https://i.ibb.co/KxQPZhb/Capture-d-e-cran-2020-11-03-a-17-39-52.png" alt="Capture-d-e-cran-2020-11-03-a-17-39-52" border="0"></a>
+When user clicks on drop-down listing : 
+![Drop-down listing](<a href="https://imgbb.com/"><img src="https://i.ibb.co/nbyzPM5/Capture-d-e-cran-2020-11-05-a-10-52-56.png" alt="Capture-d-e-cran-2020-11-05-a-10-52-56" border="0"></a>)
 
 ## Sedna integration
 Dates, number of nights, prices, availability are data collected from sedna.<br>
@@ -59,14 +58,14 @@ Sedna must be responsive to mobile<br>
 ## Data mock up Explanation
 "790€" display the lowest price triggered from Sedna database.
 "Vols AR depuis Paris" : We need to connect with "Skyscanner API"  to display this feature.
+"Nombre de passager par catamaran" : User select the number of persons. A cabin is for 2 persons. Number of cabin below increase if number of persons >2.
 "Departure" date, "arrival" date, "nb of nights", "prices" are collected from Sedna
 User should be able to have a great scrolling experience, especially on mobile. There will a lot of lines.
-Please see how our competitor does with scrolling experience : https://croisiere-cabine.com/location-croisiere-catamaran-seychelles-silhouette-dream-premium-tarifs.php#menu
+Price depends on the number of persons selected.
 
 "RESERVER" Call To Action button : <br>
 If no flights, then redirect to Sedna booking system for online payement
 If flights are included, button redirects to a form where user can drop his phone number and adress email. Dates selected and price are sent with user data to hello@crewz.io<br> Ask me for a mock up<br>
 
-"A bord" shows the clients profil pictures who already paid.
-If user clicks on profil pictures, few information are displayed just below the line.
-By clicking again of profil pictures, informations disappear and following line goes up.
+"Découvrez ceux qui ont..." shows clients data who already paid for this week.
+Data per persons are displayed just below the line.
