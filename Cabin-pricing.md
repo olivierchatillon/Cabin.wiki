@@ -57,7 +57,7 @@ Sedna must be responsive to mobile<br>
 
 ## Data mock up Explanation
 "790€" display the lowest price triggered from Sedna database.
-"Vols AR depuis Paris" : We need to connect with "Skyscanner API"  to display this feature.
+"Vols AR depuis Paris" : We need to connect with "Skyscanner API"  to display this feature. Prices triggered from skyscanner API (according to selected departure and return dates)
 "Nombre de passager par catamaran" : User select the number of persons. A cabin is for 2 persons. Number of cabin below increase if number of persons >2.
 "Departure" date, "arrival" date, "nb of nights", "prices" are collected from Sedna
 User should be able to have a great scrolling experience, especially on mobile. There will a lot of lines.
