@@ -1,11 +1,11 @@
 Welcome to the Cabin Pricing wiki!
-CREWZ organize cruises in the most beautiful islands for group of friends.
+CREWZ organize all inclusive cruises aboard catamarans in the most beautiful islands .
 # How it works :
 When someone is interested in our cruises, he can either<br>
 °book a private catamaran <br>
 or<br>
 °book a cabin if he is alone are in couple. <br>
-We focus on cabin booking here.
+We focus on single cabin booking here.
 # DESIGN ELEMENTS
 ## FONT
 TITLE :
@@ -40,7 +40,7 @@ Each time a client book online. We need to collect following information from Se
 °First Name
 °Birthday
 °City and Country
-We display these data. Please see mock up below "Clients data display feature"
+We display these data (all participants) according to each week. Please see mock up below "Clients data display feature"
 
 # Mock up
 Cabin pricing front with skyscanner feature
